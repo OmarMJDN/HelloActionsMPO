@@ -1,9 +1,14 @@
-name: HelloMP
-on:[push]
+name: HelloMPO
+
+on: [push]
 
 jobs: 
  saludo:
   runs-on: ubuntu-latest
   steps:
-  -name: HelloMPO
+  -name: Primera estapa
   run: echo "Hola mundo"
+  -name : segunda etapa
+  run:
+  -echo"step2,segundo plano"
+  
